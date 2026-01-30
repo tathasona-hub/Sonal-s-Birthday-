@@ -1,0 +1,149 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Sonal ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 30px 15px;
+}
+
+h1 {
+  font-size: 2.6rem;
+  margin-bottom: 5px;
+  animation: glow 2s infinite alternate;
+}
+
+p {
+  margin-top: 5px;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 420px;
+  margin: auto;
+  backdrop-filter: blur(10px);
+}
+
+.slideshow {
+  width: 100%;
+  height: 280px;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: fade 1s;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color: #ff4d6d;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#message {
+  display: none;
+  margin-top: 15px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+@keyframes fade {
+  from {opacity: 0.3;}
+  to {opacity: 1;}
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff; }
+  to { text-shadow: 0 0 25px #ffd1dc; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎶 Background Music (plays after click) -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+  <h1>Happy Birthday Sonal 🎂</h1>
+  <p>To the love of my life ❤️</p>
+
+  <div class="card">
+
+    <!-- 📸 Photo Slideshow -->
+    <div class="slideshow">
+      <img id="slide" src="photo1.jpg">
+    </div>
+
+    <!-- 🎁 Surprise Button -->
+    <button onclick="startSurprise()">Click for Surprise 🎁</button>
+
+    <!-- 💌 Message -->
+    <div id="message">
+      <p>
+        Sonal ❤️<br><br>
+        Tum meri life ka sabse beautiful part ho ✨<br>
+        Tumhari smile meri duniya hai 🌍<br>
+        Har din tumhare saath special lagta hai 💖<br><br>
+        Happy Birthday my love 🎉🎂<br>
+        Forever & always ❤️
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// 📸 Slideshow
+let photos = [
+  "photo1.jpg",
+  "photo2.jpg",
+  "photo3.jpg",
+  "photo4.jpg"
+];
+
+let index = 0;
+setInterval(() => {
+  index = (index + 1) % photos.length;
+  document.getElementById("slide").src = photos[index];
+}, 2500);
+
+// 🎶 Music + Message on click
+function startSurprise() {
+  document.getElementById("message").style.display = "block";
+  document.getElementById("bgMusic").play();
+}
+</script>
+
+</body>
+</html>
